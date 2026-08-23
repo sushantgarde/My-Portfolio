@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-bg: #030303;
+  --color-brand-card: #0a0a0c;
+  --color-brand-border: #16161a;
+  --color-brand-accent: #10b981; /* Premium Emerald/Signal Green */
+  --color-brand-accent-glow: rgba(16, 185, 129, 0.15);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030303;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c1c22;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #272730;
+}
+
+/* Floating Grid background effect */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
+
+/* Glow gradient mesh background */
+.radial-glow {
+  background: radial-gradient(circle at 50% 50%, var(--color-brand-accent-glow) 0%, transparent 60%);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--color-brand-accent);
+  color: #030303;
+}
+
+/* Print styles for a perfect single-page PDF */
+@media print {
+  html, body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide everything except the resume section content */
+  header,
+  #navbar-header,
+  nav,
+  footer,
+  #print-resume-btn,
+  .print\:hidden,
+  [id^="headlessui-"] {
+    display: none !important;
+  }
+
+  /* Ensure the app layout itself doesn't wrap or constrain printing */
+  #portfolio-app-root,
+  #portfolio-main-content,
+  #resume-view-section {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  /* Target the canvas card and make it look like a clean white sheet */
+  #resume-paper-canvas,
+  #original-resume-print-layout {
+    border: none !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Ensure high contrast for all printed headers and texts */
+  h1, h2, h3, h4, h5, h6, p, span, li, a {
+    color: #000000 !important;
+    text-shadow: none !important;
+  }
+
+  /* Specific color adjustments for elements we want to keep distinct */
+  .text-brand-accent {
+    color: #047857 !important; /* Deep emerald for high-contrast crisp readability */
+  }
+
+  /* Layout tweaks for clean single page sizing */
+  @page {
+    size: A4 portrait;
+    margin: 1.5cm 1.5cm 1.2cm 1.5cm;
+  }
+}
+
+/* Certificate isolation printing rules */
+body.printing-certificate {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+body.printing-certificate #root > div:not(#certificate-modal-wrapper),
+body.printing-certificate #portfolio-app-root,
+body.printing-certificate #portfolio-main-content,
+body.printing-certificate #resume-view-section,
+body.printing-certificate nav,
+body.printing-certificate footer {
+  display: none !important;
+}
+
+body.printing-certificate #certificate-modal-wrapper {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 9999999 !important;
+  background: white !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+body.printing-certificate #certificate-print-area {
+  border: 12px double #854d0e !important; /* Elegant gold/amber border */
+  box-shadow: none !important;
+  background-color: #fdfbf7 !important; /* Parchment look */
+  padding: 2.5rem !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+
