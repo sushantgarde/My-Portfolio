@@ -33,7 +33,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-IGNITE-2026-W1',
     skills: ['Rapid Prototyping', 'System Architecture', 'Python Automation', 'FastAPI'],
     style: 'gold',
-    fileUrl: 'public/certificates/ignite-2026.jpeg'
+    fileUrl: '/certificates/ignite-2026.jpeg'
   },
   {
     id: 'h2f-2025',
@@ -43,7 +43,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-H2F-2025-F25',
     skills: ['Machine Learning Model Deployment', 'Team Leadership', 'REST APIs', 'Pitching'],
     style: 'emerald',
-    fileUrl: 'public/certificates/h2f-national.jpg'
+    fileUrl: '/certificates/h2f-national.jpg'
   },
   {
     id: 'gfg-ml-2026',
@@ -53,7 +53,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-GFG-ML-88319',
     skills: ['Supervised Learning', 'Feature Engineering', 'Model Tuning', 'Scikit-Learn'],
     style: 'purple',
-    fileUrl: 'public/certificates/gfg-ml-certification.jpg'
+    fileUrl: '/certificates/gfg-ml-certification.jpg'
   },
   {
     id: 'ibm-ai-2024',
@@ -63,7 +63,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-IBM-AIW-2098',
     skills: ['Enterprise LLMs', 'RAG Systems', 'Watson Studio', 'Cognitive Agents'],
     style: 'blue',
-    fileUrl: 'public/certificates/ibm-ai-workshop.jpg'
+    fileUrl: '/certificates/ibm-ai-workshop.jpg'
   },
   {
     id: 'deloitte-da-2024',
@@ -73,7 +73,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-DEL-DA-49102',
     skills: ['Data Cleaning', 'PowerBI', 'Business Intelligence', 'Data Quality Analysis'],
     style: 'slate',
-    fileUrl: 'public/certificates/deloitte-data-analytics.jpg'
+    fileUrl: '/certificates/deloitte-data-analytics.jpg'
   },
   {
     id: 'tata-dv-2024',
@@ -83,7 +83,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-TAT-DV-77291',
     skills: ['Data Storytelling', 'Dashboard Design', 'Executive Presentation', 'Visual Aesthetics'],
     style: 'slate',
-    fileUrl: 'public/certificates/tata-data-visualization.jpg'
+    fileUrl: '/certificates/tata-data-visualization.jpg'
   },
   {
     id: 'devdash-2025',
@@ -93,7 +93,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-DD-MINI-091',
     skills: ['Agile Development', 'Git workflows', 'Front-end Integration'],
     style: 'slate',
-    fileUrl: 'public/certificates/devdash-mini-hackathon.jpg'
+    fileUrl: '/certificates/devdash-mini-hackathon.jpg'
   },
   {
     id: 'gfg-ds-2024',
@@ -103,7 +103,7 @@ export const certifications: Certification[] = [
     credentialId: 'SG-GFG-DS-10394',
     skills: ['Data Preprocessing', 'EDA', 'Matplotlib', 'Exploratory Analysis'],
     style: 'purple',
-    fileUrl: 'public/certificates/gfg-data-science-workshop.jpg'
+    fileUrl: '/certificates/gfg-data-science-workshop.jpg'
   },
   {
     id: 'college-idea-2024',
@@ -113,6 +113,6 @@ export const certifications: Certification[] = [
     credentialId: 'SG-NCER-IDEA-24',
     skills: ['Product Ideation', 'Feasibility Audits', 'Technical Pitching'],
     style: 'slate',
-    fileUrl: 'public/certificates/college-ideathon.jpg'
+    fileUrl: '/certificates/college-ideathon.jpg'
   }
 ];
